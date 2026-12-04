@@ -1,7 +1,7 @@
 # Spec: the first releases
 
 - **Status:** Proposed
-- **Related:** [ADR-0001](../adr/0001-module-design.md) (design of the module); [the DevStack test bench](devstack-test-bench.md); [openstack-multitenant-reference](https://github.com/CyprisTech/openstack-multitenant-reference), which consumes the module
+- **Related:** [ADR-0001](../adr/0001-module-design.md) (design of the module); [the DevStack test bench](devstack-test-bench.md); [openstack-landing-zone](https://github.com/CyprisTech/openstack-landing-zone), which consumes the module
 
 ## Problem
 

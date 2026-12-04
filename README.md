@@ -19,7 +19,7 @@ OpenTofu and Terraform module that lays the foundation of a landing zone on an O
 ## Who it is for
 
 - **Operators of private OpenStack clouds** who prepare projects for teams, and want that foundation as code, reviewed and repeatable.
-- **Platform teams** that build a landing zone with [openstack-multitenant-reference](https://github.com/CyprisTech/openstack-multitenant-reference): this module provides its level 1, the cloud foundation.
+- **Platform teams** that build a landing zone with [openstack-landing-zone](https://github.com/CyprisTech/openstack-landing-zone): this module provides its level 1, the cloud foundation.
 
 On a public cloud, the provider's own IAM and console play this part; the tenant layer works the same either way.
 

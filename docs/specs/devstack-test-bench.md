@@ -1,13 +1,13 @@
 # Spec: a DevStack test bench
 
 - **Status:** Proposed
-- **Related:** the `cloud-baseline` module design (ADR-0001, to be written); [openstack-multitenant-reference](https://github.com/CyprisTech/openstack-multitenant-reference), whose `v0.7` (routed operator planes and operator segments) needs the same bench
+- **Related:** the `cloud-baseline` module design (ADR-0001, to be written); [openstack-landing-zone](https://github.com/CyprisTech/openstack-landing-zone), whose `v0.7` (routed operator planes and operator segments) needs the same bench
 
 ## Problem
 
 `cloud-baseline` creates objects that need the `admin` role: projects, quotas, users, role assignments, aggregates, flavors, images, provider networks, address scopes, subnet pools, shared security groups and DNS zones. Its tests cannot run in a project with the `member` role, and they must not run against a production cloud: a wrong plan there changes every tenant at once.
 
-The reference has the same need for its routed operator planes and the segments an operator gives each project (`v0.7`): address scopes, subnet pools and an operator router that holds routes to the tenant prefixes, and provider segments behind an operator gateway, tested on a cloud whose operator planes we control. Its availability zones (`v0.5`) need no bench: the reference tests their placement with mocked providers ([ADR-0011](https://github.com/CyprisTech/openstack-multitenant-reference/blob/main/docs/adr/0011-resilience-scope.md) of the reference).
+The reference has the same need for its routed operator planes and the segments an operator gives each project (`v0.7`): address scopes, subnet pools and an operator router that holds routes to the tenant prefixes, and provider segments behind an operator gateway, tested on a cloud whose operator planes we control. Its availability zones (`v0.5`) need no bench: the reference tests their placement with mocked providers ([ADR-0011](https://github.com/CyprisTech/openstack-landing-zone/blob/main/docs/adr/0011-resilience-scope.md) of the reference).
 
 ## Goal
 
